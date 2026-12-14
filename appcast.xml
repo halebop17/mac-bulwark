@@ -3,20 +3,15 @@
     <channel>
         <title>MacBulwark</title>
         <item>
-            <title>MacBulwark 1.5.1</title>
-            <pubDate>Thu, 10 Dec 2026 19:22:23 +0000</pubDate>
-            <sparkle:version>15</sparkle:version>
-            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+            <title>MacBulwark 1.6.0</title>
+            <pubDate>Mon, 14 Dec 2026 04:10:11 +0000</pubDate>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[
-<p>MacBulwark 1.5.1 uses less CPU with apps that open many connections, such as torrent clients.</p>
-<ul>
-<li>New per-app switch: <b>Log allowed connections</b>. Turn it off for a busy app and MacBulwark stops recording its allowed connections in Activity, which saves CPU. Blocked connections are always shown, and blocking works as before.</li>
-<li>In Activity, right-click an app and choose <b>Stop Logging Allowed Connections</b>. If the app isn't in your list yet, it's added with all traffic allowed.</li>
-<li>The firewall does less work for every new connection, for all apps.</li>
-</ul>
+<ul><li>Bug fixes release.</li></ul>
             ]]></description>
-            <enclosure url="https://github.com/halebop17/mac-bulwark/releases/download/v1.5.1/MacBulwark-1.5.1.dmg" type="application/octet-stream" sparkle:edSignature="cFwPCrR2UJzynmHVU2Bm6iK5lQqFjk7ZQd0M/hVYoAYNUkGSid1QVv9P0o7HAfTW70t35UVBhOi1gcOb8mDXDA==" length="3457844"/>
+            <enclosure url="https://github.com/halebop17/mac-bulwark/releases/download/v1.6.0/MacBulwark-1.6.0.dmg" type="application/octet-stream" sparkle:edSignature="i3feu58B04ewKMXldMAU+7SmLnSCSH9kFIzbH0be/1yNIWtSVQ1oVkOoTQwoRl97XbVfR7PrcZevn2OhSLSXBA==" length="3717630"/>
         </item>
     </channel>
 </rss>
