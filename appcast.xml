@@ -3,15 +3,18 @@
     <channel>
         <title>MacBulwark</title>
         <item>
-            <title>MacBulwark 1.6.0</title>
-            <pubDate>Mon, 14 Dec 2026 04:10:11 +0000</pubDate>
-            <sparkle:version>16</sparkle:version>
-            <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
+            <title>MacBulwark 1.6.1</title>
+            <pubDate>Fri, 18 Dec 2026 16:25:11 +0000</pubDate>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>1.6.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[
-<ul><li>Bug fixes release.</li></ul>
+<ul>
+<li>Report a Problem… (Help menu) and a new Support tab in Settings send bug reports, ideas and questions with screenshots straight to Monokern support.</li>
+<li>Help menu: MacBulwark Manual and What's New in MacBulwark open the manual and changelog on monokern.app.</li>
+</ul>
             ]]></description>
-            <enclosure url="https://github.com/halebop17/mac-bulwark/releases/download/v1.6.0/MacBulwark-1.6.0.dmg" type="application/octet-stream" sparkle:edSignature="i3feu58B04ewKMXldMAU+7SmLnSCSH9kFIzbH0be/1yNIWtSVQ1oVkOoTQwoRl97XbVfR7PrcZevn2OhSLSXBA==" length="3717630"/>
+            <enclosure url="https://github.com/halebop17/mac-bulwark/releases/download/v1.6.1/MacBulwark-1.6.1.dmg" type="application/octet-stream" sparkle:edSignature="YDnI0BJiP0HdeYFaEyTHlQ6WvAI+sACRwOUsxOQNYcqy92iqlwhaAswI4aAZp8jH7HQmv+4bTlg4xjS5/tlrCA==" length="4063856"/>
         </item>
     </channel>
 </rss>
